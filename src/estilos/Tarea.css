@@ -1,0 +1,22 @@
+.tarea{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    width: 100%;
+    margin-top: 15px;
+    background-color: rgb(67, 72, 98);
+    border-radius: 10px;
+    padding: 15px;
+}
+.tarea-completada{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    width: 100%;
+    margin-top: 15px;
+    background-color: rgb(61, 64, 82);
+    border-radius: 10px;
+    padding: 15px;
+}

@@ -1,0 +1,12 @@
+.formularioContenedor {
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+}

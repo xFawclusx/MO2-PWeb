@@ -1,0 +1,17 @@
+.botonEliminar {
+  width: 100px;
+  height: 40px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color:#454755;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.botonEliminar:hover {
+  background-color: #833434;
+}

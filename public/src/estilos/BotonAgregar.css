@@ -1,0 +1,16 @@
+.boton-agregar {
+  width: 100px;
+  height: 61px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color:#454755;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.boton-agregar:hover {
+  background-color: #236e08;
+}

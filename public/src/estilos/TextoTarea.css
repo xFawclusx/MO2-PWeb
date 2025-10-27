@@ -1,0 +1,20 @@
+.textoTarea{
+    width: 400px;
+    color: white;
+    font-size: 18px;    
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    
+}
+p{
+    margin-left: 10px;
+}
+input{
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
+.texto-tachado{
+    text-decoration: line-through black 2px double;
+}
